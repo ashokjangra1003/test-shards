@@ -1,0 +1,8 @@
+{
+  "runners": 2,
+  "seconds": {
+    "api": 9,
+    "db": 6,
+    "cli": 3
+  }
+}

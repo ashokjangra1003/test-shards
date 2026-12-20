@@ -1,0 +1,15 @@
+[
+  {
+    "packages": [
+      "api"
+    ],
+    "seconds": 9
+  },
+  {
+    "packages": [
+      "db",
+      "cli"
+    ],
+    "seconds": 9
+  }
+]
